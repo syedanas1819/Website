@@ -1,0 +1,25 @@
+# robots.txt — Synova Pharma
+# https://www.synovapharma.com/
+
+# Allow all compliant search engine bots
+User-agent: *
+Allow: /
+
+# Block access to any private or admin directories (add as needed)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Disallow: /*.json$
+
+# Block aggressive scrapers (optional)
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Disallow: /
+
+# Sitemap location
+Sitemap: https://www.synovapharma.com/sitemap.xml
